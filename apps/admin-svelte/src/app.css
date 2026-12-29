@@ -35,10 +35,12 @@
   --accent-fg: #ffffff;
   --info: #3b82f6;
 
-  /* Semantic — reserved for severity/status only */
-  --destructive: #ef4444;
-  --success: #22c55e;
-  --warning: #f59e0b;
+  /* Semantic — reserved for severity/status only.
+     Darkened from #ef4444 / #22c55e / #f59e0b (same hue + saturation) so they
+     pass 4.5:1 as text on the light page, card, and tinted row/pill backgrounds. */
+  --destructive: #d41212;
+  --success: #157b3b;
+  --warning: #966006;
 }
 
 /* Dark mode */
